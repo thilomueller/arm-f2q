@@ -1,0 +1,163 @@
+{
+  "hardware_id": "grid_4_f87cd6ac56f7",
+  "initial_hardware_context": {
+    "mst_aggregation": "total",
+    "mst_coefficient_power": 0.0,
+    "n_physical_qubits": 4,
+    "placement": {
+      "logical_to_physical": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "name": "molecular_grid_snake",
+      "seed": null
+    },
+    "placement_hash": "c754b05bf29196d3c81b22db3d50b3634e6369e5bb9ce12aeb77b81194e3a9d0",
+    "placement_name": "molecular_grid_snake",
+    "placement_seed": null,
+    "placement_vector": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "topology": {
+      "family": "grid",
+      "n_physical_qubits": 4,
+      "parameters": {
+        "bidirectional": true,
+        "cols": 2,
+        "n_physical_qubits": 4,
+        "n_unused_physical_qubits": 0,
+        "rows": 2,
+        "shape": [
+          2,
+          2
+        ],
+        "shape_source": "near_square_auto"
+      }
+    },
+    "topology_family": "grid",
+    "topology_parameters": {
+      "bidirectional": true,
+      "cols": 2,
+      "n_physical_qubits": 4,
+      "n_unused_physical_qubits": 0,
+      "rows": 2,
+      "shape": [
+        2,
+        2
+      ],
+      "shape_source": "near_square_auto"
+    }
+  },
+  "logical_to_physical": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "optimization": {
+    "active_physical_slots": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "base_encoding_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_encoding_bits": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_logical_to_physical": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "best_logical_to_slot": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "best_objective": 28.0,
+    "best_placement_switch_bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "encoding_bits_convention": "xor_base_encoding_mask",
+    "encoding_learning_rate": 0.5,
+    "identity_route": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "identity_route_hash": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44",
+    "n_encoding_variables": 24,
+    "n_physical_qubits": 4,
+    "n_placement_switches": 6,
+    "placement_initial_logit": -5.0,
+    "placement_learning_rate": 0.5,
+    "placement_mode": "joint",
+    "placement_network": "benes",
+    "placement_network_hash": "18709b1ea87b2f83573531211778b537bdd154b863fcc44a3e90f4877e98f067",
+    "switch_bits_convention": "xor_identity_route"
+  }
+}

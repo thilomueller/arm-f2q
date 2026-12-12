@@ -1,0 +1,342 @@
+{
+  "standard": {
+    "configuration": {
+      "arm": {
+        "encoding": {
+          "learning_rate": 0.5
+        },
+        "include_reverse": true,
+        "initial_logit": -1.5,
+        "learning_rate": 0.5,
+        "mst_ansatz": "line_brickwall",
+        "objectives": [
+          "mst"
+        ],
+        "placement": {
+          "initial_logit": -5.0,
+          "learning_rate": 0.5,
+          "mode": "joint",
+          "network": "benes"
+        },
+        "samples_per_step": 16384,
+        "seeds": [
+          0,
+          1
+        ],
+        "steps": 450,
+        "structural_ansatz": "line_brickwall"
+      },
+      "compilation": {
+        "approximation_degree": 1.0,
+        "basis_gates": [
+          "rz",
+          "sx",
+          "x",
+          "cx"
+        ],
+        "initial_layout": "identity",
+        "optimization_level": 1,
+        "routing": "disabled",
+        "scheduling": "none",
+        "seed_transpiler": 0
+      },
+      "hamiltonian": {
+        "coefficient_cutoff": 1e-08,
+        "combine_duplicates": true,
+        "exclude_identity_from_metrics": true
+      },
+      "hardware": {
+        "bonsai": "complete_graph_native_embedding_max_nodes_N",
+        "heavy_hex": "center_smallest_index_sorted_bfs",
+        "hubbard_grid": "physical_site_pair",
+        "molecular_grid": "snake",
+        "topologies": [
+          "heavy_hex",
+          "grid"
+        ]
+      },
+      "mappings": {
+        "bonsai_variants": [
+          "homogeneous",
+          "heterogeneous"
+        ],
+        "ferrmion_version": "0.11.0",
+        "hatt_hubbard_sizes": [
+          5
+        ],
+        "hatt_revision": "fd2944553aa2f25420c17cda1fbba7670b516518",
+        "hatt_timeout_seconds": 1800,
+        "standard": [
+          "jordan_wigner",
+          "bravyi_kitaev",
+          "parity",
+          "ternary_tree",
+          "hatt"
+        ],
+        "tt_pauli_priority": "ZXY"
+      },
+      "mst": {
+        "aggregation": "total",
+        "coefficient_power": 0.0,
+        "per_term_cost": "mst_tree_cnot_upper_bound"
+      },
+      "optimizer": {
+        "adam_beta1": 0.9,
+        "adam_beta2": 0.999,
+        "adam_eps": 1e-08,
+        "checkpoint_logits_every": 0,
+        "deadline_seconds": 3600.0,
+        "deadline_semantics": "cooperative",
+        "deterministic_min_delta": 0.0,
+        "early_stopping_patience": "none",
+        "evaluate_deterministic_every": 1,
+        "gradient_clip_norm": 6.0,
+        "init_logit_noise_std": 0.0,
+        "logit_clip": [
+          -5.0,
+          5.0
+        ],
+        "saturation_threshold_high": 0.95,
+        "saturation_threshold_low": 0.05,
+        "scheduler": {
+          "decay_rate": 0.95,
+          "decay_steps": 100,
+          "enabled": false,
+          "min_learning_rate": "none"
+        }
+      },
+      "problems": [
+        {
+          "D": 3,
+          "L": 5,
+          "boundary_condition": "open",
+          "chemical_potential": 0.0,
+          "enumeration": "snake_blocked",
+          "family": "fermi_hubbard_2d",
+          "hopping": 1.0,
+          "id": "hubbard_5x5",
+          "interaction": 4.0,
+          "n_modes": 50,
+          "subset": "primary"
+        },
+        {
+          "D": 7,
+          "L": 10,
+          "boundary_condition": "open",
+          "chemical_potential": 0.0,
+          "enumeration": "snake_blocked",
+          "family": "fermi_hubbard_2d",
+          "hopping": 1.0,
+          "id": "hubbard_10x10",
+          "interaction": 4.0,
+          "n_modes": 200,
+          "subset": "primary"
+        }
+      ],
+      "tree": {
+        "exact_max_subsets": 65536,
+        "limit_counts": "subsets_of_nonterminal_physical_vertices",
+        "method": "auto",
+        "root_policy": "lowest_terminal"
+      },
+      "trotter": {
+        "barriers": false,
+        "dt": 0.1,
+        "pauli_order": "lexicographic",
+        "pauli_ordering_seeds": [
+          0
+        ],
+        "repetitions": 1,
+        "source_order": "physical_hermitian_sources_before_enumeration"
+      }
+    },
+    "environment": {
+      "cuda_driver_version": null,
+      "cuda_runtime_version": null,
+      "cupy_version": null,
+      "f2q_mapper_version": "0.1.0",
+      "ferrmion_version": "0.11.0",
+      "gpu_model": null,
+      "matplotlib_version": "3.11.0",
+      "numpy_version": "2.5.1",
+      "pandas_version": "3.0.3",
+      "pyscf_version": "2.14.0",
+      "python_version": "3.13.15",
+      "qiskit_nature_version": "0.8.0",
+      "qiskit_version": "2.5.0",
+      "scipy_version": "1.18.0"
+    },
+    "scenarios": {
+      "hubbard_10x10_scenarios.json": [
+        "scenario-c95fca119ee72e4f835901833ef49f8f901b7b67237e765ac6073bfa3d6f3e1f",
+        "scenario-d85bca15fd0392e822b75a7aa41e7e9be2f4ade9f5ff4e6a0e26d28516a166da",
+        "scenario-7c86b271bd5f3501dc9917a1fa113581e8f5f356e4def27908f26f6160c3953b",
+        "scenario-13e082f804c43ef15a28eb4ed5343dc1fdb6db5a813c0fc5dfb5a27c3da857fc"
+      ],
+      "hubbard_5x5_scenarios.json": [
+        "scenario-c91052555a814eea455eb9ec21c8b32703c896ac53e79e552b3716ac57f788da",
+        "scenario-4ed898f5a8520b92200ba9b6551c96b319f94c5e42e38f7e1c2cca17bc5bb507",
+        "scenario-4b2d84e864a06f5587964873ae01ec292675379ebc88b4a42520f55003c280ce",
+        "scenario-98972773480dd53ceca542356cd445d507c82562850dd100e4c6f6ca227428c4"
+      ]
+    }
+  },
+  "extended_heavy_hex": {
+    "configuration": {
+      "arm": {
+        "encoding": {
+          "learning_rate": 0.15
+        },
+        "include_reverse": true,
+        "initial_logit": 0.0,
+        "learning_rate": 0.5,
+        "mst_ansatz": "placement_induced",
+        "objectives": [
+          "mst"
+        ],
+        "placement": {
+          "initial_logit": 0.0,
+          "learning_rate": 0.5,
+          "mode": "joint",
+          "network": "benes"
+        },
+        "samples_per_step": 1500,
+        "seeds": [
+          0,
+          1
+        ],
+        "steps": 1500
+      },
+      "compilation": {
+        "approximation_degree": 1.0,
+        "basis_gates": [
+          "rz",
+          "sx",
+          "x",
+          "cx"
+        ],
+        "initial_layout": "identity",
+        "optimization_level": 1,
+        "routing": "disabled",
+        "scheduling": "none",
+        "seed_transpiler": 0
+      },
+      "hamiltonian": {
+        "coefficient_cutoff": 1e-08,
+        "combine_duplicates": true,
+        "exclude_identity_from_metrics": true
+      },
+      "hardware": {
+        "bonsai": "complete_graph_native_embedding_max_nodes_N",
+        "heavy_hex": "center_smallest_index_sorted_bfs",
+        "hubbard_grid": "physical_site_pair",
+        "molecular_grid": "snake",
+        "topologies": [
+          "heavy_hex"
+        ]
+      },
+      "mappings": {
+        "bonsai_variants": [
+          "homogeneous",
+          "heterogeneous"
+        ],
+        "ferrmion_version": "0.11.0",
+        "hatt_hubbard_sizes": [
+          5
+        ],
+        "hatt_revision": "fd2944553aa2f25420c17cda1fbba7670b516518",
+        "hatt_timeout_seconds": 1800,
+        "standard": [
+          "jordan_wigner",
+          "bravyi_kitaev",
+          "parity",
+          "ternary_tree",
+          "hatt"
+        ],
+        "tt_pauli_priority": "ZXY"
+      },
+      "mst": {
+        "aggregation": "total",
+        "coefficient_power": 0.0,
+        "per_term_cost": "mst_tree_cnot_upper_bound"
+      },
+      "optimizer": {
+        "adam_beta1": 0.9,
+        "adam_beta2": 0.999,
+        "adam_eps": 1e-08,
+        "checkpoint_logits_every": 0,
+        "deadline_seconds": 3600.0,
+        "deadline_semantics": "cooperative",
+        "deterministic_min_delta": 0.0,
+        "early_stopping_patience": "none",
+        "evaluate_deterministic_every": 1,
+        "gradient_clip_norm": 10.0,
+        "init_logit_noise_std": 0.0,
+        "logit_clip": [
+          -5.0,
+          5.0
+        ],
+        "saturation_threshold_high": 0.95,
+        "saturation_threshold_low": 0.05,
+        "scheduler": {
+          "decay_rate": 0.95,
+          "decay_steps": 100,
+          "enabled": false,
+          "min_learning_rate": "none"
+        }
+      },
+      "problems": [
+        {
+          "D": 5,
+          "L": 10,
+          "boundary_condition": "open",
+          "chemical_potential": 0.0,
+          "enumeration": "snake_blocked",
+          "family": "fermi_hubbard_2d",
+          "hopping": 1.0,
+          "id": "hubbard_10x10",
+          "interaction": 4.0,
+          "n_modes": 200,
+          "subset": "primary"
+        }
+      ],
+      "tree": {
+        "exact_max_subsets": 65536,
+        "limit_counts": "subsets_of_nonterminal_physical_vertices",
+        "method": "auto",
+        "root_policy": "lowest_terminal"
+      },
+      "trotter": {
+        "barriers": false,
+        "dt": 0.1,
+        "pauli_order": "lexicographic",
+        "pauli_ordering_seeds": [
+          0
+        ],
+        "repetitions": 1,
+        "source_order": "physical_hermitian_sources_before_enumeration"
+      }
+    },
+    "environment": {
+      "cuda_driver_version": 13000,
+      "cuda_runtime_version": 12090,
+      "cupy_version": "14.1.1",
+      "f2q_mapper_version": "0.1.0",
+      "ferrmion_version": "0.11.0",
+      "gpu_model": "NVIDIA L4",
+      "matplotlib_version": "3.11.0",
+      "numpy_version": "2.5.1",
+      "pandas_version": "3.0.3",
+      "pyscf_version": "2.14.0",
+      "python_version": "3.13.15",
+      "qiskit_nature_version": "0.8.0",
+      "qiskit_version": "2.5.0",
+      "scipy_version": "1.18.0"
+    },
+    "scenarios": {
+      "hubbard_10x10_scenarios.json": [
+        "scenario-c95fca119ee72e4f835901833ef49f8f901b7b67237e765ac6073bfa3d6f3e1f"
+      ]
+    }
+  }
+}

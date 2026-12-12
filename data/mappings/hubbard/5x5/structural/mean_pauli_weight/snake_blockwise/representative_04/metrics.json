@@ -1,0 +1,8 @@
+{
+  "recomputed": {
+    "coefficient_weighted_mean_pauli_weight": 2.706451612903226,
+    "max_pauli_weight": 9,
+    "mean_pauli_weight": 2.991489361702128,
+    "n_nonidentity_terms": 235
+  }
+}

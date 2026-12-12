@@ -1,0 +1,33 @@
+[project]
+name = "f2q_mapper"
+version = "0.1.0"
+description = "Learn linear fermion-to-qubit mappings using ARM optimization of CNOT circuits."
+readme = "README.md"
+authors = [{ name = "Thilo Mueller" }]
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.4.3"]
+
+[project.optional-dependencies]
+qiskit = ["qiskit>=2.0"]
+fermion = ["qiskit>=2.0", "qiskit-nature>=0.8"]
+visualization = ["matplotlib>=3.10"]
+chemistry = ["qiskit>=2.0", "qiskit-nature>=0.8", "pyscf>=2.15.1"]
+cuda11 = ["cupy-cuda11x"]
+cuda12 = ["cupy-cuda12x"]
+cuda13 = ["cupy-cuda13x"]
+test = ["pytest>=9.0.2", "qiskit>=2.0", "qiskit-nature>=0.8", "openfermion>=1.7.1", "matplotlib>=3.10", "scipy>=1.15"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["f2q_mapper*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

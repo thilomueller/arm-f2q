@@ -1,0 +1,125 @@
+{
+  "active_gates": [
+    {
+      "candidate_index": 2,
+      "control": 1,
+      "target": 0
+    },
+    {
+      "candidate_index": 5,
+      "control": 2,
+      "target": 1
+    },
+    {
+      "candidate_index": 6,
+      "control": 0,
+      "target": 1
+    },
+    {
+      "candidate_index": 8,
+      "control": 1,
+      "target": 0
+    },
+    {
+      "candidate_index": 9,
+      "control": 3,
+      "target": 2
+    },
+    {
+      "candidate_index": 10,
+      "control": 1,
+      "target": 2
+    },
+    {
+      "candidate_index": 11,
+      "control": 2,
+      "target": 1
+    },
+    {
+      "candidate_index": 12,
+      "control": 0,
+      "target": 1
+    },
+    {
+      "candidate_index": 14,
+      "control": 1,
+      "target": 0
+    }
+  ],
+  "candidate_controls": [
+    0,
+    2,
+    1,
+    3,
+    1,
+    2,
+    0,
+    2,
+    1,
+    3,
+    1,
+    2,
+    0,
+    2,
+    1,
+    3,
+    1,
+    2
+  ],
+  "candidate_targets": [
+    1,
+    3,
+    0,
+    2,
+    2,
+    1,
+    1,
+    3,
+    0,
+    2,
+    2,
+    1,
+    1,
+    3,
+    0,
+    2,
+    2,
+    1
+  ],
+  "gate_order": "chronological",
+  "layer_offsets": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    16,
+    17,
+    18
+  ],
+  "mask": [
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0
+  ]
+}

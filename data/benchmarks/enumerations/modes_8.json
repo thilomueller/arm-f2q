@@ -1,0 +1,30 @@
+[
+  {
+    "enumeration_id": "enum_29101ebf1ead68502950",
+    "n_modes": 8,
+    "old_to_new": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "enumeration_id": "enum_75b9c7c2a60e8dcc7856",
+    "n_modes": 8,
+    "old_to_new": [
+      4,
+      7,
+      5,
+      6,
+      3,
+      0,
+      2,
+      1
+    ]
+  }
+]

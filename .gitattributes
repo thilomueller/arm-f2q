@@ -1,0 +1,11 @@
+# Use LF line endings across platforms
+* text=auto eol=lf
+
+# Preserve scientific data byte-for-byte
+data/** -text
+
+# Binary files
+*.npz binary
+*.npy binary
+*.gz binary
+*.zip binary

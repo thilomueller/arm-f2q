@@ -1,0 +1,91 @@
+{
+  "active_space": null,
+  "active_space_reduction": false,
+  "atoms": [
+    "O",
+    "C",
+    "O"
+  ],
+  "basis": "sto-3g",
+  "benchmark_id": "co2_sto3g",
+  "canonical_mode_ordering": "qiskit_nature_blockwise_alpha_then_beta",
+  "charge": 0,
+  "coefficient_cutoff": 1e-08,
+  "dependency_versions": {
+    "pyscf": "2.14.0",
+    "qiskit": "2.5.0",
+    "qiskit_nature": "0.8.0"
+  },
+  "driver": "qiskit_nature.second_q.drivers.PySCFDriver",
+  "driver_version": "0.8.0",
+  "fermionic_operator_sha256": "66693c4421291a2068eb0798786c3b453af6fe7fcf8e531b95fe4ee6b28c4ca6",
+  "frozen_core": false,
+  "frozen_orbital_policy": "none",
+  "frozen_orbitals": [],
+  "geometry": [
+    {
+      "coordinates": [
+        0.0,
+        0.0,
+        -1.16
+      ],
+      "symbol": "O"
+    },
+    {
+      "coordinates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "symbol": "C"
+    },
+    {
+      "coordinates": [
+        0.0,
+        0.0,
+        1.16
+      ],
+      "symbol": "O"
+    }
+  ],
+  "geometry_provenance": "NIST CCCBDB experimental geometry reference (https://cccbdb.nist.gov/)",
+  "geometry_source": "preset",
+  "geometry_string": "O 0 0 -1.16; C 0 0 0; O 0 0 1.16",
+  "geometry_unit": "angstrom",
+  "integral_convention": "Qiskit Nature ElectronicIntegrals second-quantized convention",
+  "integral_index_ordering": "chemist_ordering_as_returned_by_Qiskit_Nature",
+  "molecule_label": "CO2",
+  "molecule_name": "co2",
+  "multiplicity": 1,
+  "n_modes": 30,
+  "n_spatial_orbitals": 15,
+  "n_spin_orbitals": 30,
+  "nuclear_repulsion_energy": 58.39196810151725,
+  "nuclear_repulsion_in_fermionic_operator": false,
+  "num_alpha_particles": 11,
+  "num_beta_particles": 11,
+  "num_particles": [
+    11,
+    11
+  ],
+  "num_total_particles": 22,
+  "operator_kind": "electronic_second_quantized_hamiltonian",
+  "orbital_ordering": "PySCF order preserved",
+  "orbital_space": "full_molecular_orbital_space",
+  "particle_number_reduction": false,
+  "problem_family": "molecular_electronic",
+  "pyscf_spin": 0,
+  "pyscf_spin_convention": "n_alpha_minus_n_beta_equals_2S",
+  "pyscf_version": "2.14.0",
+  "qiskit_nature_version": "0.8.0",
+  "qiskit_version": "2.5.0",
+  "scf_converged": true,
+  "scf_convergence_options": {},
+  "scf_method_requested": "AUTO",
+  "scf_method_resolved": "RHF",
+  "source_mode_ordering": "qiskit_nature_blockwise_alpha_then_beta",
+  "source_operator_sha256": "66693c4421291a2068eb0798786c3b453af6fe7fcf8e531b95fe4ee6b28c4ca6",
+  "spin": 0,
+  "spin_orbital_convention": "Qiskit Nature blocked alpha then beta",
+  "stage": "structural"
+}

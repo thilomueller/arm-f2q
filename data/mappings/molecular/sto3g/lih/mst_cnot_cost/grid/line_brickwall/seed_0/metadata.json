@@ -1,0 +1,42 @@
+{
+  "ansatz_family": "line_brickwall",
+  "benchmark_id": "lih_sto3g_trotter",
+  "benchmark_path": "data/benchmarks/molecular/sto3g/lih/variants/trotter",
+  "coefficient_cutoff": 1e-08,
+  "content_hash": "3b0e1040db3dafe7411f33809c458a41bc740814ea283b7f33fa24c4b2c4585c",
+  "enumeration": {
+    "family": "qiskit_native",
+    "name": "qiskit_native",
+    "old_to_new": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "scope": "problem",
+    "seed": null
+  },
+  "hardware_id": "grid_12_b9903cc2e7f0",
+  "majorana_convention": "gamma[2m]=a_m+a_m^dagger; gamma[2m+1]=i(a_m^dagger-a_m)",
+  "mapping_id": "arm_e914c0c5cb87520f0684",
+  "matrix_convention": "column vectors; A acts after enumeration, B on canonical occupations",
+  "n_modes": 12,
+  "n_qubits": 12,
+  "objective": "mst_cnot_cost",
+  "pauli_order": "q[N-1]...q[0]",
+  "reference_encoding": "jordan_wigner",
+  "schema_version": "1.0",
+  "seed": 0,
+  "source_operator_sha256": "d623609699b2c74b7dd40bed152ee9780a72826b9f8e5c31c66a88e8e9bfaa63",
+  "provenance_class": "original",
+  "benchmark_kind": "trotter",
+  "circuit_resource_link": "same_mapping"
+}

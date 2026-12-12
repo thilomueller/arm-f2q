@@ -1,0 +1,65 @@
+{
+  "ansatz": {
+    "ansatz_edge_count": 0,
+    "directed_micro_layers_per_round": 0,
+    "family": "line_brickwall",
+    "include_reverse": true,
+    "matching_layers_per_round": 0,
+    "n_layers": 36,
+    "n_parameters": 306,
+    "n_qubits": 18,
+    "rounds": 9
+  },
+  "best_loss": 93858.0,
+  "completed_optimizer_steps": 450,
+  "configuration": {
+    "adam_beta1": 0.9,
+    "adam_beta2": 0.999,
+    "adam_eps": 1e-08,
+    "deadline_seconds": 3600.0,
+    "deadline_semantics": "cooperative",
+    "deterministic_min_delta": 0.0,
+    "early_stopping_patience": null,
+    "evaluate_deterministic_every": 1,
+    "gradient_clip_norm": 6.0,
+    "init_logit_noise_std": 0.0,
+    "init_logit_value": -1.5,
+    "learning_rate": 0.5,
+    "logit_clip": [
+      -5.0,
+      5.0
+    ],
+    "lr_scheduler": {
+      "decay_rate": 0.95,
+      "decay_steps": 100,
+      "enabled": false,
+      "min_learning_rate": null
+    },
+    "parameter_blocks": [
+      {
+        "name": "encoding",
+        "size": 306
+      },
+      {
+        "initial_logit": -5.0,
+        "learning_rate": 0.5,
+        "name": "placement",
+        "size": 62
+      }
+    ],
+    "samples_per_step": 5000,
+    "saturation_threshold_high": 0.95,
+    "saturation_threshold_low": 0.05,
+    "seed": 0,
+    "steps": 450
+  },
+  "reference_loss": 100578.0,
+  "stopping_reason": "completed",
+  "placement": {
+    "initial_logit": -5.0,
+    "learning_rate": 0.5,
+    "mode": "joint",
+    "network": "benes"
+  },
+  "backend": "cuda"
+}

@@ -1,0 +1,9 @@
+majorana_index,canonical_mode,enumerated_mode,sign,pauli_qNminus1_to_q0
+0,0,0,1,XIII
+1,0,0,1,YZIZ
+2,1,1,-1,YZXY
+3,1,1,1,YIXX
+4,2,2,1,ZXXX
+5,2,2,-1,ZYYY
+6,3,3,-1,ZYZY
+7,3,3,1,ZYIX

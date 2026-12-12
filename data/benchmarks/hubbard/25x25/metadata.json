@@ -1,0 +1,20 @@
+{
+  "benchmark_id": "hubbard_25x25",
+  "boundary_condition": "open",
+  "canonical_site_index_formula": "site = x + rows * y",
+  "chemical_potential": 0.0,
+  "cols": 25,
+  "expected_nonidentity_pauli_terms": 6675,
+  "hopping": 1.0,
+  "interaction": 4.0,
+  "mode_index_formula": "2 * site + spin",
+  "mode_ordering": "qiskit_site_major_spin_interleaved",
+  "n_modes": 1250,
+  "n_nonzero_fermionic_terms": 5425,
+  "n_sites": 625,
+  "problem_family": "fermi_hubbard_2d",
+  "provenance": "generated from the stated Hubbard model parameters",
+  "rows": 25,
+  "source_operator_sha256": "1a9f1b4847bd744e76bd3c9febb7d7fcbf040a7819c77983d7e08ce60a1fe615",
+  "zero_coefficient_terms_omitted": true
+}

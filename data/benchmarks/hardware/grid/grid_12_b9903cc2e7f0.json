@@ -1,0 +1,86 @@
+{
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      10
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      10,
+      11
+    ]
+  ],
+  "hardware_id": "grid_12_b9903cc2e7f0",
+  "name": "grid",
+  "parameters": {
+    "bidirectional": true,
+    "cols": 4,
+    "n_physical_qubits": 12,
+    "n_unused_physical_qubits": 0,
+    "rows": 3,
+    "shape": [
+      3,
+      4
+    ],
+    "shape_source": "near_square_auto"
+  }
+}

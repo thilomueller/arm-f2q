@@ -1,0 +1,27 @@
+name: CPU tests
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.12', '3.13']
+    env:
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install .
+      - run: python examples/01_basic_optimization.py
+      - run: python -m pip install '.[test,chemistry]'
+      - run: python -m pytest -ra
+      - run: python examples/02_fermionic_hamiltonian.py
+      - run: python examples/03_fermi_hubbard.py
+      - run: python examples/04_time_evolution.py
+      - run: python examples/06_use_learned_mapping.py
+      - run: python -m compileall -q examples
+      - run: python reproduction/plot_depth_calibration.py
+      - run: python -m validation.verify_dataset
+        if: matrix.python-version == '3.13'

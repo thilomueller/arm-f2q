@@ -1,0 +1,635 @@
+{
+  "scenarios": [
+    {
+      "edges": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          17
+        ]
+      ],
+      "hardware": {
+        "bidirectional": true,
+        "distance": 3,
+        "distance_policy": "auto_smallest_capacity",
+        "n_physical_qubits": 19,
+        "n_unused_physical_qubits": 5,
+        "requested_minimum_physical_qubits": null
+      },
+      "placement": {
+        "active_physical_register": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17
+        ],
+        "fermionic_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "fully_connected_random_sanity_check": false,
+        "logical_to_physical": [
+          4,
+          15,
+          16,
+          3,
+          11,
+          5,
+          10,
+          9,
+          17,
+          12,
+          14,
+          0,
+          6,
+          7
+        ],
+        "n_physical_qubits": 19,
+        "n_unused_physical_qubits": 5,
+        "physical_mode_embedding": [
+          4,
+          15,
+          16,
+          3,
+          11,
+          5,
+          10,
+          9,
+          17,
+          12,
+          14,
+          0,
+          6,
+          7
+        ],
+        "physical_to_logical": [
+          11,
+          -1,
+          -1,
+          3,
+          0,
+          5,
+          12,
+          13,
+          -1,
+          7,
+          6,
+          4,
+          9,
+          -1,
+          10,
+          1,
+          2,
+          8,
+          -1
+        ],
+        "placement_hash": "f8d6b4fef26e70b8246656ff622d1dd3d53e9a25f627fc6ce577113a2ce2d215",
+        "placement_name": "heavy_hex_bfs",
+        "placement_seed": null,
+        "placement_source": "minimum_eccentricity_smallest_index_sorted_bfs",
+        "placement_vector": [
+          4,
+          15,
+          16,
+          3,
+          11,
+          5,
+          10,
+          9,
+          17,
+          12,
+          14,
+          0,
+          6,
+          7
+        ]
+      },
+      "scenario_id": "scenario-1b7cdf6936d593957ae84aeb2d2f5ca57d00e129a7f598e1f845fba71c6c341c"
+    },
+    {
+      "edges": [
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          18
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          11,
+          17
+        ]
+      ],
+      "hardware": {
+        "bidirectional": true,
+        "distance": 3,
+        "distance_policy": "auto_smallest_capacity",
+        "n_physical_qubits": 19,
+        "n_unused_physical_qubits": 5,
+        "requested_minimum_physical_qubits": null
+      },
+      "placement": null,
+      "scenario_id": "scenario-15bc2bc46ed1ec80c749b4c4b463a6985bcbb581819704435182294322213ec2"
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "hardware": {
+        "bidirectional": true,
+        "cols": 4,
+        "n_physical_qubits": 16,
+        "n_unused_physical_qubits": 2,
+        "rows": 4,
+        "shape": [
+          4,
+          4
+        ],
+        "shape_source": "near_square_auto"
+      },
+      "placement": {
+        "active_physical_register": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          14,
+          15
+        ],
+        "fermionic_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "fully_connected_random_sanity_check": false,
+        "logical_to_physical": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          6,
+          5,
+          4,
+          8,
+          9,
+          10,
+          11,
+          15,
+          14
+        ],
+        "n_physical_qubits": 16,
+        "n_unused_physical_qubits": 2,
+        "physical_mode_embedding": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          6,
+          5,
+          4,
+          8,
+          9,
+          10,
+          11,
+          15,
+          14
+        ],
+        "physical_to_logical": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          6,
+          5,
+          4,
+          8,
+          9,
+          10,
+          11,
+          -1,
+          -1,
+          13,
+          12
+        ],
+        "placement_hash": "f7032a6b11ddf5754c353719734e2bfb0043fa74010e8f0481dc451d21d3bed2",
+        "placement_name": "molecular_grid_snake",
+        "placement_seed": null,
+        "placement_source": "row_alternating_snake_left_to_right_first",
+        "placement_vector": [
+          0,
+          1,
+          2,
+          3,
+          7,
+          6,
+          5,
+          4,
+          8,
+          9,
+          10,
+          11,
+          15,
+          14
+        ]
+      },
+      "scenario_id": "scenario-84eeedcce0c0a50960f47d9242e5af4c45c0586765bd2eb17a4eb0180405ba65"
+    },
+    {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "hardware": {
+        "bidirectional": true,
+        "cols": 4,
+        "n_physical_qubits": 16,
+        "n_unused_physical_qubits": 2,
+        "rows": 4,
+        "shape": [
+          4,
+          4
+        ],
+        "shape_source": "near_square_auto"
+      },
+      "placement": null,
+      "scenario_id": "scenario-46a9a5e28909c2ab265c4b0508fc54e3dced38656c40a0e8d29e409ba7c63e29"
+    }
+  ]
+}

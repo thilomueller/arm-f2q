@@ -1,0 +1,94 @@
+{
+  "edges": [
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      13
+    ],
+    [
+      1,
+      13
+    ],
+    [
+      1,
+      14
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      3,
+      9
+    ],
+    [
+      3,
+      15
+    ],
+    [
+      4,
+      15
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      5,
+      12
+    ],
+    [
+      5,
+      16
+    ],
+    [
+      6,
+      17
+    ],
+    [
+      7,
+      17
+    ],
+    [
+      7,
+      18
+    ],
+    [
+      8,
+      12
+    ],
+    [
+      8,
+      18
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      10,
+      16
+    ],
+    [
+      11,
+      15
+    ],
+    [
+      11,
+      17
+    ]
+  ],
+  "hardware_id": "heavy_hex_19_de4086a9694d",
+  "name": "heavy_hex",
+  "parameters": {
+    "bidirectional": true,
+    "distance": 3,
+    "distance_policy": "auto_smallest_capacity",
+    "n_physical_qubits": 19,
+    "n_unused_physical_qubits": 7,
+    "requested_minimum_physical_qubits": null
+  }
+}

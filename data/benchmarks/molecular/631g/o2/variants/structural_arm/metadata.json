@@ -1,0 +1,82 @@
+{
+  "active_space": null,
+  "active_space_reduction": false,
+  "atoms": [
+    "O",
+    "O"
+  ],
+  "basis": "6-31g",
+  "benchmark_id": "o2_631g_structural_arm_original",
+  "canonical_mode_ordering": "qiskit_nature_blockwise_alpha_then_beta",
+  "charge": 0,
+  "coefficient_cutoff": 1e-08,
+  "dependency_versions": {
+    "pyscf": "2.14.0",
+    "qiskit": "2.5.0",
+    "qiskit_nature": "0.8.0"
+  },
+  "driver": "qiskit_nature.second_q.drivers.PySCFDriver",
+  "driver_version": "0.8.0",
+  "fermionic_operator_sha256": "d51055a10f82fb0ad64804cd17f4864a05dfd02d2b1ff50bd5507a71a4b4c3ad",
+  "frozen_core": false,
+  "frozen_orbital_policy": "none",
+  "frozen_orbitals": [],
+  "geometry": [
+    {
+      "coordinates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "symbol": "O"
+    },
+    {
+      "coordinates": [
+        0.0,
+        0.0,
+        1.208
+      ],
+      "symbol": "O"
+    }
+  ],
+  "geometry_provenance": "NIST CCCBDB experimental geometry reference (https://cccbdb.nist.gov/)",
+  "geometry_source": "preset",
+  "geometry_string": "O 0 0 0; O 0 0 1.208",
+  "geometry_unit": "angstrom",
+  "integral_convention": "Qiskit Nature ElectronicIntegrals second-quantized convention",
+  "integral_index_ordering": "chemist_ordering_as_returned_by_Qiskit_Nature",
+  "molecule_label": "O2",
+  "molecule_name": "o2",
+  "multiplicity": 3,
+  "n_modes": 36,
+  "n_spatial_orbitals": 18,
+  "n_spin_orbitals": 36,
+  "nuclear_repulsion_energy": 28.035878724238415,
+  "nuclear_repulsion_in_fermionic_operator": false,
+  "num_alpha_particles": 9,
+  "num_beta_particles": 7,
+  "num_particles": [
+    9,
+    7
+  ],
+  "num_total_particles": 16,
+  "operator_kind": "electronic_second_quantized_hamiltonian",
+  "orbital_ordering": "PySCF order preserved",
+  "orbital_space": "full_molecular_orbital_space",
+  "particle_number_reduction": false,
+  "problem_family": "molecular_electronic",
+  "pyscf_spin": 2,
+  "pyscf_spin_convention": "n_alpha_minus_n_beta_equals_2S",
+  "pyscf_version": "2.14.0",
+  "qiskit_nature_version": "0.8.0",
+  "qiskit_version": "2.5.0",
+  "scf_converged": true,
+  "scf_convergence_options": {},
+  "scf_method_requested": "AUTO",
+  "scf_method_resolved": "ROHF",
+  "source_mode_ordering": "qiskit_nature_blockwise_alpha_then_beta",
+  "source_operator_sha256": "d51055a10f82fb0ad64804cd17f4864a05dfd02d2b1ff50bd5507a71a4b4c3ad",
+  "spin": 2,
+  "spin_orbital_convention": "Qiskit Nature blocked alpha then beta",
+  "stage": "structural_arm_original"
+}

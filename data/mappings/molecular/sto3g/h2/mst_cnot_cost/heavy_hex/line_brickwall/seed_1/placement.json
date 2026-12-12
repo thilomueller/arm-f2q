@@ -1,0 +1,143 @@
+{
+  "hardware_id": "heavy_hex_19_37511696211b",
+  "initial_hardware_context": {
+    "mst_aggregation": "total",
+    "mst_coefficient_power": 0.0,
+    "n_physical_qubits": 19,
+    "placement": {
+      "logical_to_physical": [
+        4,
+        15,
+        16,
+        3
+      ],
+      "name": "heavy_hex_bfs",
+      "seed": null
+    },
+    "placement_hash": "d32103d0a5b6bddf6e9fa9b5b645d76b9072fcc3f76cfdd4f1d854845aadb047",
+    "placement_name": "heavy_hex_bfs",
+    "placement_seed": null,
+    "placement_vector": [
+      4,
+      15,
+      16,
+      3
+    ],
+    "topology": {
+      "family": "heavy_hex",
+      "n_physical_qubits": 19,
+      "parameters": {
+        "bidirectional": true,
+        "distance": 3,
+        "distance_policy": "auto_smallest_capacity",
+        "n_physical_qubits": 19,
+        "n_unused_physical_qubits": 15,
+        "requested_minimum_physical_qubits": null
+      }
+    },
+    "topology_family": "heavy_hex",
+    "topology_parameters": {
+      "bidirectional": true,
+      "distance": 3,
+      "distance_policy": "auto_smallest_capacity",
+      "n_physical_qubits": 19,
+      "n_unused_physical_qubits": 15,
+      "requested_minimum_physical_qubits": null
+    }
+  },
+  "logical_to_physical": [
+    4,
+    15,
+    16,
+    3
+  ],
+  "optimization": {
+    "active_physical_slots": [
+      4,
+      15,
+      16,
+      3
+    ],
+    "base_encoding_mask": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "best_encoding_bits": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "best_logical_to_physical": [
+      4,
+      15,
+      16,
+      3
+    ],
+    "best_logical_to_slot": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "best_objective": 36.0,
+    "best_placement_switch_bits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "encoding_bits_convention": "xor_base_encoding_mask",
+    "encoding_learning_rate": 0.5,
+    "identity_route": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "identity_route_hash": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44",
+    "n_encoding_variables": 18,
+    "n_physical_qubits": 19,
+    "n_placement_switches": 6,
+    "placement_initial_logit": -5.0,
+    "placement_learning_rate": 0.5,
+    "placement_mode": "joint",
+    "placement_network": "benes",
+    "placement_network_hash": "18709b1ea87b2f83573531211778b537bdd154b863fcc44a3e90f4877e98f067",
+    "switch_bits_convention": "xor_identity_route"
+  }
+}
